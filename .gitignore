@@ -1,0 +1,8 @@
+node_modules/
+whisper.cpp/
+out/
+samples/
+downloads/
+remotion-captions/public/captions.json
+.DS_Store
+.hyperframes/
